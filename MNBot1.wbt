@@ -1,0 +1,315 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.5773493160076048 -0.5773493160076048 -0.5773521755489468 4.188783877410008
+  position -4.912563157992779e-06 -3.2528184670668365e-07 1.7670008162439292
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+}
+WoodenBox {
+  translation -0.18 -0.45 0.04
+  rotation 0 1 0 1.01459e-06
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.14 -0.45 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.14 -0.37 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.01 -0.09 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(3)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.23 -0.27 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(4)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.33 -0.27 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(5)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.33 -0.17 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(6)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.43 -0.17 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(7)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.43 0.12 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(8)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.43 0.02 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(38)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.43 -0.07 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(39)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.33 0.12 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(9)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.33 0.22 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(10)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.33 0.32 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(11)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.23 0.42 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(12)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.13 0.42 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(13)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.13 0.32 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(14)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.03 0.22 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(15)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.03 0.12 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(16)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.07 0.12 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(17)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.17 0.12 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(18)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.17 0.22 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(19)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.17 0.32 0.04
+  rotation 0 1 0 1.01459e-06
+  name "wooden box(20)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.17 0.42 0.04
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(21)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.27 0.42 0.040001
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(22)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.37 0.42 0.040002
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(23)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 0.42 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(24)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 0.32 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(25)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 0.22 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(26)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 0.12 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(27)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 0.02 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(28)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 -0.07 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(29)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 -0.17 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(30)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 -0.27 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(31)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 -0.36 0.0400028
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(32)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.45 -0.45 0.0400034
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(33)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.18 -0.35 0.0400001
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(34)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.18 -0.25 0.0400001
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(35)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.08 -0.15 0.0399991
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(36)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.01 -0.15 0.0399982
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(40)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.18 -0.15 0.0400001
+  rotation 0 -1 0 -5.307179586466759e-06
+  name "wooden box(37)"
+  size 0.1 0.1 0.1
+}
+Solid {
+  translation 0.14 -0.45 0.11
+  rotation 0 1 0 4.692820414042842e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.00112917 0.712932 0.167758
+      }
+      geometry Cone {
+        bottomRadius 0.02
+        height 0.05
+      }
+    }
+  ]
+}
+Solid {
+  translation -0.46 -0.45 0.11
+  rotation 0 1 0 4.692820414042842e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.735531 0.0725567 0.0404669
+      }
+      geometry Cone {
+        bottomRadius 0.02
+        height 0.05
+      }
+    }
+  ]
+  name "solid(1)"
+}
+E-puck {
+  translation 0.002994233018999149 -0.4432629765289721 -6.39619957881251e-05
+  rotation 9.24792e-10 4.86633e-10 -1 -1.4925053071795862
+  controller "controllerMNbot"
+}
+Solid {
+  translation -0.32 -0.48 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 1
+      }
+      geometry Box {
+        size 0.2 0.05 0.1
+      }
+    }
+  ]
+  name "solid(2)"
+}
